@@ -1,0 +1,37 @@
+{
+    "S001": {
+    "name":"Arav Sharma",
+    "age":20,
+    "email":"aravsharma025@gmail.com",
+    "course":"Python",
+    "marks":92
+    },
+    "S002": {
+        "name":"Ritika Ved",
+        "age":18,
+        "email":"vedritika@example.com",
+        "course":"Java",
+        "marks":80
+    },
+    "S003": {
+        "name":"Priya Sharma",
+        "age":22,
+        "email":"sharmapriya@gmail.com",
+        "course":"Python",
+        "marks":99
+    },
+    "S004": {
+        "name":"Sam Varma",
+        "age":17,
+        "email":"samvarma@gmail.com",
+        "course":"C",
+        "marks":79
+    },
+    "S005": {
+        "name":"Seema R",
+        "age":23,
+        "email":"rseema@gmail.com",
+        "course":"C",
+        "marks":85
+    }
+}
